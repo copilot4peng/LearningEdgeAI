@@ -1,0 +1,109 @@
+第 02 章交付文件清单
+以下相对路径均以 02：PyTorch 模型开发与训练 为根目录。
+
+填充原有文件（41）
+02.01 PyTorch 基础/02.01.01 Tensor 张量.md
+02.01 PyTorch 基础/02.01.02 Tensor Shape、Dtype、Device.md
+02.01 PyTorch 基础/02.01.03 CPU Tensor 与 CUDA Tensor.md
+02.01 PyTorch 基础/02.01.04 Tensor 运算.md
+02.01 PyTorch 基础/02.01.05 自动求导 Autograd.md
+02.01 PyTorch 基础/02.01.06 torch.nn.Module.md
+02.01 PyTorch 基础/02.01.07 forward() 与计算图.md
+02.01 PyTorch 基础/02.01.08 Dataset 与 DataLoader.md
+02.01 PyTorch 基础/02.01.09 Optimizer 与 Scheduler.md
+02.01 PyTorch 基础/02.01.10 Checkpoint 与模型权重.md
+02.02 模型训练流程/02.02.01 数据集准备.md
+02.02 模型训练流程/02.02.02 数据标注格式.md
+02.02 模型训练流程/02.02.03 数据增强.md
+02.02 模型训练流程/02.02.04 模型加载.md
+02.02 模型训练流程/02.02.05 冻结与解冻网络层.md
+02.02 模型训练流程/02.02.06 迁移学习.md
+02.02 模型训练流程/02.02.07 Fine-tuning.md
+02.02 模型训练流程/02.02.08 训练日志与 Loss 曲线.md
+02.02 模型训练流程/02.02.09 验证集评估.md
+02.02 模型训练流程/02.02.10 模型保存与恢复.md
+02.03 YOLO 深入学习/02.03.01 YOLO 网络结构.md
+02.03 YOLO 深入学习/02.03.02 Backbone.md
+02.03 YOLO 深入学习/02.03.03 Neck.md
+02.03 YOLO 深入学习/02.03.04 Head.md
+02.03 YOLO 深入学习/02.03.05 检测损失函数.md
+02.03 YOLO 深入学习/02.03.06 标签格式与数据配置.md
+02.03 YOLO 深入学习/02.03.07 训练参数配置.md
+02.03 YOLO 深入学习/02.03.08 模型大小与计算量.md
+02.03 YOLO 深入学习/02.03.09 不同输入分辨率的影响.md
+02.03 YOLO 深入学习/02.03.10 小目标检测问题.md
+02.04 模型评估/02.04.01 训练集与测试集划分.md
+02.04 模型评估/02.04.02 混淆矩阵.md
+02.04 模型评估/02.04.03 PR 曲线.md
+02.04 模型评估/02.04.04 mAP 计算.md
+02.04 模型评估/02.04.05 模型精度与速度权衡.md
+02.04 模型评估/02.04.06 错误样本分析.md
+02.04 模型评估/02.04.07 数据集质量分析.md
+02.05 实验项目/Demo A 训练自己的图像分类模型.md
+02.05 实验项目/Demo B 训练自己的 YOLO 模型.md
+02.05 实验项目/Demo C 模型评估报告生成器.md
+阶段考核.md
+
+新增教材与辅助文件（50）
+.gitignore
+README.md
+requirements.txt
+FILES.txt
+scripts/assessment.py
+scripts/check_materials.py
+scripts/environment.py
+experiments/basics/01_tensor.py
+experiments/basics/02_metadata.py
+experiments/basics/03_transfer.py
+experiments/basics/04_ops.py
+experiments/basics/05_autograd.py
+experiments/basics/06_module.py
+experiments/basics/07_graph.py
+experiments/basics/08_loader.py
+experiments/basics/09_step.py
+experiments/basics/10_checkpoint.py
+experiments/demo_a/data.py
+experiments/demo_a/train.py
+experiments/demo_b/detect.py
+experiments/demo_b/prepare.py
+experiments/demo_c/report.py
+experiments/demo_c/sample.py
+experiments/metrics/01_split.py
+experiments/metrics/02_confusion.py
+experiments/metrics/03_pr.py
+experiments/metrics/04_ap.py
+experiments/metrics/05_benchmark.py
+experiments/metrics/06_errors.py
+experiments/metrics/07_audit.py
+experiments/training/01_prepare.py
+experiments/training/02_labels.py
+experiments/training/03_augment.py
+experiments/training/04_load.py
+experiments/training/05_freeze.py
+experiments/training/06_transfer.py
+experiments/training/07_finetune.py
+experiments/training/08_curves.py
+experiments/training/09_validate.py
+experiments/training/10_resume.py
+experiments/yolo/01_overview.py
+experiments/yolo/02_backbone.py
+experiments/yolo/03_neck.py
+experiments/yolo/04_head.py
+experiments/yolo/05_loss.py
+experiments/yolo/06_labels.py
+experiments/yolo/07_config.py
+experiments/yolo/08_cost.py
+experiments/yolo/09_resolution.py
+experiments/yolo/10_tiny.py
+
+运行资源（本地缓存，忽略版本控制）
+runs/coco8.zip
+runs/yolov8n.pt
+runs/resnet18-f37072fd.pth
+缓存缺失时，对应脚本会按文档说明下载。
+
+检查范围
+前期仅做过环境盘点和小型张量、NMS 算子检查。按学习者后续要求，未启动课程实验、训练、推理、ONNX 对照或板端验证。
+章节给出的数值是手算、示例数据或预期现象。实际速度、峰值、精度和硬件兼容性需在练习中记录。
+scripts/check_materials.py 仅做本地文档、脚本语法、代码块与源码一致性检查。
+test.ipynb 属于原有的独立笔记，未写入课程。其他章节不在本次交付范围内。

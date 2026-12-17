@@ -1,0 +1,7 @@
+# Python 3.11/3.12，先按 README 安装 torch 和一款 ONNX Runtime
+numpy==1.26.4
+onnx==1.17.0
+onnxscript==0.4.0
+onnx-ir==0.1.9
+Pillow>=10,<13
+matplotlib>=3.8,<3.11

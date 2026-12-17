@@ -1,0 +1,11 @@
+# Python 3.12。先按 README 安装配对的 torch 和 torchvision。
+torch>=2.8,<3
+torchvision>=0.23,<1
+numpy>=1.26,<2.3
+Pillow>=10
+matplotlib>=3.8
+PyYAML>=6.0
+ultralytics==8.3.242
+opencv-python>=4.10,<4.13
+onnx==1.19.1
+onnxruntime>=1.20,<2

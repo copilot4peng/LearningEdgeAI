@@ -1,0 +1,100 @@
+第 03 章交付文件清单
+根目录为 03：模型格式、ONNX 与推理基础
+
+原有 39 份 Markdown 已填充
+03.01 模型文件的本质/03.01.01 模型结构与模型权重.md
+03.01 模型文件的本质/03.01.02 .pt、.pth、.onnx 的区别.md
+03.01 模型文件的本质/03.01.03 模型参数与计算图.md
+03.01 模型文件的本质/03.01.04 算子 Operator.md
+03.01 模型文件的本质/03.01.05 输入输出 Tensor.md
+03.01 模型文件的本质/03.01.06 静态 Shape 与动态 Shape.md
+03.01 模型文件的本质/03.01.07 Batch 维度.md
+03.01 模型文件的本质/03.01.08 模型精度与数值类型.md
+03.02 ONNX 深入学习/03.02.01 ONNX 的设计目标.md
+03.02 ONNX 深入学习/03.02.02 ONNX Graph.md
+03.02 ONNX 深入学习/03.02.03 Node、Initializer、ValueInfo.md
+03.02 ONNX 深入学习/03.02.04 ONNX Opset.md
+03.02 ONNX 深入学习/03.02.05 PyTorch 导出 ONNX.md
+03.02 ONNX 深入学习/03.02.06 ONNX 模型检查.md
+03.02 ONNX 深入学习/03.02.07 动态输入尺寸.md
+03.02 ONNX 深入学习/03.02.08 不支持算子问题.md
+03.02 ONNX 深入学习/03.02.09 图优化与算子融合.md
+03.02 ONNX 深入学习/03.02.10 ONNX 模型简化.md
+03.03 ONNX Runtime/03.03.01 ONNX Runtime 架构.md
+03.03 ONNX Runtime/03.03.02 Execution Provider.md
+03.03 ONNX Runtime/03.03.03 CPUExecutionProvider.md
+03.03 ONNX Runtime/03.03.04 CUDAExecutionProvider.md
+03.03 ONNX Runtime/03.03.05 TensorRT Execution Provider.md
+03.03 ONNX Runtime/03.03.06 Session 与 Tensor 输入输出.md
+03.03 ONNX Runtime/03.03.07 C++ API.md
+03.03 ONNX Runtime/03.03.08 Python API.md
+03.03 ONNX Runtime/03.03.09 算子回退与性能问题.md
+03.04 模型转换与精度验证/03.04.01 PyTorch 与 ONNX 输出对齐.md
+03.04 模型转换与精度验证/03.04.02 预处理一致性.md
+03.04 模型转换与精度验证/03.04.03 后处理一致性.md
+03.04 模型转换与精度验证/03.04.04 数值误差.md
+03.04 模型转换与精度验证/03.04.05 最大绝对误差.md
+03.04 模型转换与精度验证/03.04.06 平均绝对误差.md
+03.04 模型转换与精度验证/03.04.07 不同精度模型对比.md
+03.04 模型转换与精度验证/03.04.08 转换失败问题定位.md
+03.05 实验项目/Demo A 模型格式转换工具.md
+03.05 实验项目/Demo B 多后端推理对比.md
+03.05 实验项目/Demo C 模型精度一致性测试工具.md
+阶段考核.md
+
+新增文件（49）
+.gitignore
+README.md
+requirements.txt
+FILES.txt
+scripts/assessment.py
+scripts/check_materials.py
+experiments/alignment/lab01_compare.py
+experiments/alignment/lab02_preprocess.py
+experiments/alignment/lab03_postprocess.py
+experiments/alignment/lab04_numeric.py
+experiments/alignment/lab05_maximum.py
+experiments/alignment/lab06_mean.py
+experiments/alignment/lab07_precisions.py
+experiments/alignment/lab08_locate.py
+experiments/common.py
+experiments/demo_a/convert.py
+experiments/demo_a/models.py
+experiments/demo_b/benchmark.py
+experiments/demo_c/cases.py
+experiments/demo_c/metrics.py
+experiments/demo_c/report.py
+experiments/files/lab01_weights.py
+experiments/files/lab02_formats.py
+experiments/files/lab03_graph.py
+experiments/files/lab04_operators.py
+experiments/files/lab05_io.py
+experiments/files/lab06_shapes.py
+experiments/files/lab07_batch.py
+experiments/files/lab08_precision.py
+experiments/onnx_graph/lab01_interchange.py
+experiments/onnx_graph/lab02_graph.py
+experiments/onnx_graph/lab03_fields.py
+experiments/onnx_graph/lab04_opset.py
+experiments/onnx_graph/lab05_export.py
+experiments/onnx_graph/lab06_check.py
+experiments/onnx_graph/lab07_dynamic.py
+experiments/onnx_graph/lab08_unsupported.py
+experiments/onnx_graph/lab09_optimize.py
+experiments/onnx_graph/lab10_simplify.py
+experiments/runtime/lab01_session.py
+experiments/runtime/lab02_providers.py
+experiments/runtime/lab03_cpu.py
+experiments/runtime/lab04_cuda.py
+experiments/runtime/lab05_trt.py
+experiments/runtime/lab06_interface.py
+experiments/runtime/lab07_cpp.cpp
+experiments/runtime/lab08_python.py
+experiments/runtime/lab09_profile.py
+experiments/torch_model.py
+
+使用范围
+依赖版本、操作顺序、设备条件和全章索引见 README.md。
+本次只做本地资料与静态语法检查。未安装或探测本章依赖，未执行实验、编译 C++ 或做设备测试。
+课程中手算值、形状和预期现象供学习者练习核对，不是速度、精度或兼容性实测结论。
+scripts/check_materials.py 供以后复查正文与配套文件，scripts/assessment.py 用于学员完成项目后自查。
